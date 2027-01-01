@@ -14,26 +14,8 @@
 
 </div>
 
-<div align="center">
-  <h4>🕒 Live Stats (Simulated)</h4>
-
-  <!-- Local Time -->
-  ![Local Time](https://img.shields.io/badge/Local_Time-🕒_Africa%2FNairobi-3B82F6?style=for-the-badge&logo=clock&logoColor=white)
-
-  <!-- Status -->
-  ![Status](https://img.shields.io/badge/Status-🟢_Available-15803D?style=for-the-badge)
-
-  <!-- GitHub Stats -->
-  ![Commits](https://img.shields.io/github/commit-activity/m/kamaukavana-dev/kamaukavana-dev?style=for-the-badge&color=E53935)
-
-  ![Followers](https://img.shields.io/github/followers/kamaukavana-dev?style=for-the-badge&color=8B5CF6)
-
-  <br><em>Updated periodically via GitHub Actions</em>
-</div>
-
-
 <p align="center">
-  <img src="./portrait.svg" width="360" alt="Dot portrait of Daniel Maina">
+  <img src="./code-portrait.svg" width="560" alt="Portrait of Daniel Maina made from Java code">
 </p>
 ---
 ./🤔 $Whoami
