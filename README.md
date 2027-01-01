@@ -32,6 +32,9 @@
 </div>
 
 
+<p align="center">
+  <img src="./portrait.svg" width="360" alt="Dot portrait of Daniel Maina">
+</p>
 ---
 ./🤔 $Whoami
                     
