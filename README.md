@@ -121,37 +121,6 @@ const aspiringEngineer = {
 
 <br>
 
-<table>
-<tr>
-
-<td valign="top" width="50%">
-
-### ☕ Languages
-<img src="https://skillicons.dev/icons?i=java,python,javascript&perline=10"/>
-
-### 🚀 Backend Development
-<img src="https://skillicons.dev/icons?i=spring,nodejs&perline=10"/>
-
-### 🗄️ Databases
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&perline=10"/>
-
-</td>
-
-<td valign="top" width="50%">
-
-### ☁️ Cloud & DevOps
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,terraform,linux,nginx,bash,powershell&perline=10"/>
-
-### 🔄 Version Control & Collaboration
-<img src="https://skillicons.dev/icons?i=git,github&perline=10"/>
-
-### 🛠️ Development Tools
-<img src="https://skillicons.dev/icons?i=vscode,postman,figma,stackoverflow&perline=10"/>
-
-</td>
-
-</tr>
-</table>
 
 <img src="./tech-A-table.svg" width="100%" alt="Tech stack: Java, Python, JavaScript, Spring, Node.js, PostgreSQL, MySQL, Redis, Git, GitHub, VS Code, Postman, Figma, Stack Overflow, Docker, Kubernetes, AWS, Google Cloud, Terraform, Linux, Nginx, Bash, PowerShell">
 
