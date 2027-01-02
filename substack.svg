@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 112" width="100" height="112">
+<style>.g{animation:l 2.4s ease-in-out -1.5s infinite}@keyframes l{0%,100%{opacity:.35}50%{opacity:1}}
+.i{animation:s 5s ease-in-out -2.0s infinite;transform-origin:12px 12px}@keyframes s{0%,65%{transform:rotate(0)}90%,100%{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<circle class="g" cx="50" cy="46" r="33" fill="#FF6719" filter="url(#b)"/>
+<circle cx="50" cy="46" r="32" fill="#0d1117" stroke="#FF6719" stroke-width="2.5"/>
+<g transform="translate(32,28) scale(1.5)"><path class="i" fill="#FF6719" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></g>
+<text x="50" y="104" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#6e7781">Substack</text></svg>
