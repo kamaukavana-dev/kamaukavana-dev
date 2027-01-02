@@ -54,6 +54,7 @@ const aspiringEngineer = {
 
 </div>
 ---
+---
 # 🌀 Developer Ecosystem & Analytics
 <div align="center">
 <!-- Streak stats -->
@@ -86,31 +87,6 @@ const aspiringEngineer = {
 </div>
 
 ---
-
-
-### Connect & Collaborate 📱
-
-<div align="center">
-
-<a href="https://personall-portfolio-kappa.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Live_App-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App"/>
-</a>
-
-<a href="https://github.com/kamaukavana-dev" target="_blank">
-  <img src="https://img.shields.io/badge/🐙_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/daniel-kamau-ab9631389" target="_blank">
-  <img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:kavana.daniel1@gmail.com">
-  <img src="https://img.shields.io/badge/📧_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<a href="https://wa.me/254796367272" target="_blank">
-  <img src="https://img.shields.io/badge/💬_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-</a>
 
 </div>
 
