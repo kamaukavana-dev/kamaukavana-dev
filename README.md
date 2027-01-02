@@ -39,20 +39,6 @@ const aspiringEngineer = {
   status: "I dont just write code ,I architect the future 🤺"
 };
 ```
-### Connect & Collaborate 📱
-
-<div align="center">
-
-<a href="https://personall-portfolio-kappa.vercel.app"><img src="./portfolio.svg" width="88" alt="Portfolio"></a>
-<a href="https://github.com/kamaukavana-dev"><img src="./github.svg" width="88" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/daniel-kamau-ab9631389"><img src="./linkedin.svg" width="88" alt="LinkedIn"></a>
-<a href="mailto:kavana.daniel1@gmail.com"><img src="./email.svg" width="88" alt="Email"></a>
-<a href="https://wa.me/254796367272"><img src="./whatsapp.svg" width="88" alt="WhatsApp"></a>
-<a href="https://danieldevops.substack.com"><img src="./substack.svg" width="88" alt="Substack"></a>
-<a href="https://x.com/DanielKavana"><img src="./x.svg" width="88" alt="X"></a>
-<a href="https://www.reddit.com/user/kamaukavana-dev"><img src="./reddit.svg" width="88" alt="Reddit"></a>
-
-</div>
 ---
 ---
 # 🌀 Developer Ecosystem & Analytics
@@ -121,6 +107,21 @@ const aspiringEngineer = {
 </div>
 
 ---
+
+### Connect & Collaborate 📱
+
+<div align="center">
+
+<a href="https://personall-portfolio-kappa.vercel.app"><img src="./portfolio.svg" width="88" alt="Portfolio"></a>
+<a href="https://github.com/kamaukavana-dev"><img src="./github.svg" width="88" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/daniel-kamau-ab9631389"><img src="./linkedin.svg" width="88" alt="LinkedIn"></a>
+<a href="mailto:kavana.daniel1@gmail.com"><img src="./email.svg" width="88" alt="Email"></a>
+<a href="https://wa.me/254796367272"><img src="./whatsapp.svg" width="88" alt="WhatsApp"></a>
+<a href="https://danieldevops.substack.com"><img src="./substack.svg" width="88" alt="Substack"></a>
+<a href="https://x.com/DanielKavana"><img src="./x.svg" width="88" alt="X"></a>
+<a href="https://www.reddit.com/user/kamaukavana-dev"><img src="./reddit.svg" width="88" alt="Reddit"></a>
+
+</div>
 
 
 ## 🌌 Engineering Philosophy
