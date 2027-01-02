@@ -122,7 +122,7 @@ const aspiringEngineer = {
 <a href="https://www.reddit.com/user/kamaukavana-dev"><img src="./reddit.svg" width="88" alt="Reddit"></a>
 
 </div>
----
+
 
 ## 🌌 Engineering Philosophy
 
