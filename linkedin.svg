@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 112" width="100" height="112">
+<style>.g{animation:l 2.4s ease-in-out -0.6s infinite}@keyframes l{0%,100%{opacity:.35}50%{opacity:1}}
+.i{animation:s 5s ease-in-out -0.8s infinite;transform-origin:12px 12px}@keyframes s{0%,65%{transform:rotate(0)}90%,100%{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<circle class="g" cx="50" cy="46" r="33" fill="#2f8fff" filter="url(#b)"/>
+<circle cx="50" cy="46" r="32" fill="#0d1117" stroke="#2f8fff" stroke-width="2.5"/>
+<g transform="translate(32,28) scale(1.5)"><path class="i" fill="#2f8fff" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.500 9.500h3.8v1.600c.6-1 2-1.900 3.900-1.9 4 0 4.800 2.600 4.800 6V21h-4v-5.100c0-1.200 0-2.800-1.800-2.800s-2.1 1.300-2.1 2.700V21h-4.6z"/></g>
+<text x="50" y="104" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#6e7781">LinkedIn</text></svg>
