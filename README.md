@@ -123,7 +123,6 @@ const aspiringEngineer = {
 
 </div>
 ---
----
 
 ## 🌌 Engineering Philosophy
 
