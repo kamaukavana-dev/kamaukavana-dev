@@ -153,6 +153,8 @@ const aspiringEngineer = {
 </tr>
 </table>
 
+<img src="./tech-A-table.svg" width="100%" alt="Tech stack: Java, Python, JavaScript, Spring, Node.js, PostgreSQL, MySQL, Redis, Git, GitHub, VS Code, Postman, Figma, Stack Overflow, Docker, Kubernetes, AWS, Google Cloud, Terraform, Linux, Nginx, Bash, PowerShell">
+
 ### ⚡ Architecture Focus
 
 `Microservices` • `REST APIs` • `Cloud-Native` • `Event-Driven Systems` • `CI/CD` • `Observability`
